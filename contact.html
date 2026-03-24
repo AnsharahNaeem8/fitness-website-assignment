@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fitness Warriors</title>
+</head>
+
+<body bgcolor="#8AB7D1">
+
+    <header>
+        <center>
+            <h1>FITNESS WARRIORS</h1>
+            <nav>
+                <a href="index.html">Home</a> |
+                <a href="about.html">About</a> |
+                <a href="contact.html">Contact</a> |
+                <a href="gallery.html">Gallery</a>
+            </nav>
+            <hr width="60%">
+        </center>
+    </header>
+    <main>
+
+        <h2>Membership / Contact Form</h2>
+
+        <form>
+            <table cellpadding="10">
+
+                <tr>
+                    <td colspan="2">
+                        <fieldset>
+                            <legend>Personal Details</legend>
+                            <table>
+                                <tr>
+                                    <td><label for="name">Full Name:</label></td>
+                                    <td><input type="text" id="name" name="fullname" placeholder="Enter your full name">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label for="email">Email:</label></td>
+                                    <td><input type="email" id="email" name="email" placeholder="Enter your email"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="phone">Phone:</label></td>
+                                    <td><input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Gender:</td>
+                                    <td>
+                                        <input type="radio" id="male" name="gender" value="Male">
+                                        <label for="male">Male</label>
+                                        <input type="radio" id="female" name="gender" value="Female">
+                                        <label for="female">Female</label>
+                                        <input type="radio" id="other" name="gender" value="Other">
+                                        <label for="other">Other</label>
+                                    </td>
+                                </tr>
+                            </table>
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <fieldset>
+                            <legend>Membership / Services</legend>
+                            <input type="checkbox" id="personal" name="services" value="Personal Training">
+                            <label for="personal">Personal Training</label><br>
+
+                            <input type="checkbox" id="group" name="services" value="Group Classes">
+                            <label for="group">Group Classes</label><br>
+
+                            <input type="checkbox" id="nutrition" name="services" value="Nutrition Guidance">
+                            <label for="nutrition">Nutrition Guidance</label><br>
+
+                            <input type="checkbox" id="yoga" name="services" value="Yoga & Pilates">
+                            <label for="yoga">Yoga & Pilates</label><br>
+
+                            <input type="checkbox" id="weight" name="services" value="Weight Management">
+                            <label for="weight">Weight Management</label>
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <fieldset>
+                            <legend>City</legend>
+                            <label for="city">Select your city:</label>
+                            <select id="city" name="city">
+                                <option value="karachi">Karachi</option>
+                                <option value="lahore">Lahore</option>
+                                <option value="islamabad">Islamabad</option>
+                                <option value="peshawar">Peshawar</option>
+                                <option value="quetta">Quetta</option>
+                            </select>
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <fieldset>
+                            <legend>Message</legend>
+                            <textarea name="message" rows="5" cols="50"
+                                placeholder="Write your message here..."></textarea>
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                            <input type=" submit" value="Submit">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+</body>
+</html>
